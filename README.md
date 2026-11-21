@@ -1,4 +1,5 @@
 # PaNdavim
+- Install a Nerd Font and activate it in your terminal
 - Install tree-sitter-cli:
 `sudo npm install -g tree-sitter-cli`
 
