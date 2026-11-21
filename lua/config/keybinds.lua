@@ -263,3 +263,7 @@ vim.api.nvim_create_autocmd("TermOpen", {
 
 -- Markdown
 vim.api.nvim_set_keymap("n", "<leader>m", "<CMD>Markview splitToggle<CR>", { desc = "Toggles `splitview` for current buffer." });
+
+-- Comment code
+vim.keymap.set("n", "<C-\\>", "gcc", { remap = true, desc = "Comment" })
+vim.keymap.set("v", "<C-\\>", "gc", { remap = true, desc = "Comment" })
