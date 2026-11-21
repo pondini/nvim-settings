@@ -6,3 +6,5 @@ vim.opt.relativenumber = false
 vim.opt.shiftwidth = 4
 
 vim.opt.backupcopy = "yes"
+
+vim.opt.fillchars = 'eob: ,fold: ,foldopen:,foldsep: ,foldinner: ,foldclose:'
