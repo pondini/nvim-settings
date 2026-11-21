@@ -260,3 +260,6 @@ vim.api.nvim_create_autocmd("TermOpen", {
 	vim.keymap.set("n", "<C-d>", ":bd!<CR>", { buffer = true, desc = "Close terminal" })
     end
 })
+
+-- Markdown
+vim.api.nvim_set_keymap("n", "<leader>m", "<CMD>Markview splitToggle<CR>", { desc = "Toggles `splitview` for current buffer." });
