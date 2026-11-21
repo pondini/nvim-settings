@@ -1,0 +1,7 @@
+markview.lua: (Markdown Viewer)
+    - OXY2DEV/markview.nvim 
+dap.lua: (debugging)
+    - nvim-neotest/nvim-nio
+    - mfussenegger/nvim-dap
+    - rcarriga/nvim-dap-ui
+    - jay-babu/mason-nvim-dap.nvim
